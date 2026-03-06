@@ -6,5 +6,5 @@ Run LIO-SEGMOT just from detection file!
    1. seqID: "0001"
    2. detectionPath: "/home/ubuntu/fsq/liosegmot_ws/pointrcnn"
    3. saveTrackingPath: "/home/ubuntu/fsq/liosegmot_ws/tracking_results"
-   4. Note that, the seqID should match the kitti dataset sequences. It will read the detection file according to the kitti bag sequences.
+   4. Note that, the "seqID" should match the kitti dataset sequences. It will read the detection file according to the kitti bag sequences; the "detectionPath" is the detection file path; the "saveTrackingPath" is the tracking result save path using the KITTI tracking format.
 ## Finally, you can build this ros project, and launch the kitti_run.launch.
